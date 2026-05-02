@@ -44,8 +44,8 @@ export function HeroSection() {
                     transition={{ duration: 0.8, delay: 0.2, ease: "easeOut" }}
                     className="mt-8 text-lg md:text-xl text-zinc-600 max-w-2xl leading-relaxed"
                 >
-                    We help ambitious brands grow using data-driven digital marketing strategies.
-                    Stop guessing and start scaling with a team of experts dedicated to your ROI.
+                    We turn raw footage into high-quality videos using cinematic editing, 
+                    motion design and AI-assisted workflows — built to capture attention and keep viewers engaged.
                 </motion.p>
 
                 <motion.div

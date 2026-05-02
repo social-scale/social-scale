@@ -39,7 +39,7 @@ export function Footer() {
                             </span>
                         </Link>
                         <p className="text-zinc-500 max-w-sm leading-relaxed text-sm md:text-base">
-                            A holistic content approach for coaches, consultants, and creators to elevate their brand and boost engagement.
+                            High-quality video editing and AI-powered production for creators and brands that want content people actually watch.
                         </p>
                         <div className="flex gap-4">
                             {socialLinks.map((social) => (

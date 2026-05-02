@@ -46,9 +46,9 @@ export function WhyChooseUsSection() {
                         <div className="relative z-10 flex flex-col gap-8">
                             <h3 className="text-3xl font-bold font-outfit text-white">Traditional Agencies</h3>
                             <ul className="space-y-4 text-zinc-400 opacity-80">
-                                <li className="flex items-center gap-3"><span className="text-yellow-500">✕</span> Guesswork & Templates</li>
-                                <li className="flex items-center gap-3"><span className="text-yellow-500">✕</span> Focus on Vanity Metrics</li>
-                                <li className="flex items-center gap-3"><span className="text-yellow-500">✕</span> Slow Turnarounds</li>
+                                <li className="flex items-center gap-3"><span className="text-yellow-500">✕</span> Basic cuts & templates</li>
+                                <li className="flex items-center gap-3"><span className="text-yellow-500">✕</span> No storytelling approach</li>
+                                <li className="flex items-center gap-3"><span className="text-yellow-500">✕</span> Inconsistent quality</li>
                             </ul>
 
                             <div className="w-full h-px bg-white/10 my-4" />
@@ -57,9 +57,9 @@ export function WhyChooseUsSection() {
                                 Scale Socials
                             </h3>
                             <ul className="space-y-4 text-white font-medium">
-                                <li className="flex items-center gap-3"><span className="text-green-400">✓</span> Blueprint-Driven Growth</li>
-                                <li className="flex items-center gap-3"><span className="text-green-400">✓</span> Obsessive ROI Tracking</li>
-                                <li className="flex items-center gap-3"><span className="text-green-400">✓</span> Agile & Aggressive Scaling</li>
+                                <li className="flex items-center gap-3"><span className="text-green-400">✓</span> Cinematic storytelling edits</li>
+                                <li className="flex items-center gap-3"><span className="text-green-400">✓</span> AI-powered workflows</li>
+                                <li className="flex items-center gap-3"><span className="text-green-400">✓</span> Fast & consistent delivery</li>
                             </ul>
                         </div>
                     </motion.div>
